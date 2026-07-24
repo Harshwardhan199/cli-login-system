@@ -46,6 +46,9 @@ cli-login-system/
 │ ├── session_repository.go # Concrete GORM SessionRepository
 │ └── user_repository.go # Concrete GORM UserRepository
 │
+├── migrations/
+│   ├── 001_create_users.sql    # DDL Migration file for users table schema
+│   └── 002_create_sessions.sql # DDL Migration file for sessions table schema
 ├── .env # Environment variables configuration file
 ├── .gitignore # Git ignore configuration
 ├── Dockerfile # Multi-stage Docker build configuration
